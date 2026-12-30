@@ -12,13 +12,13 @@ const Skills = () => {
       skills: ['Python', 'Django', 'MySQL', 'SQLite']
     },
     {
+      title: 'Wordpress  & E-commerce',
+      skills: ['WordPress', 'WooCommerce', 'Elementor', 'Hostinger', 'Domain connection']
+    },
+    {
       title: 'Other Languages & Tools',
       skills: ['C++', 'VS Code', 'Git', 'GitHub',]
     },
-    {
-      title: 'Wordpress  & E-commerce',
-      skills: ['WordPress', 'WooCommerce', 'Elementor', 'Hostinger', 'Domain connection']
-    }
   ];
 
   return (
@@ -34,15 +34,15 @@ const Skills = () => {
           Technical Skills
         </motion.h2>
 
-        <div className="skills-grid">
+        <div className="skills-grid ">
           {skillCategories.map((category, index) => (
             <motion.div
               key={index}
               className="skill-category glass-panel"
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-50px" }}
-              whileHover={{ y: -5, boxShadow: "0 10px 30px rgba(0, 0, 0, 0.3)" }}
+              initial={{ opacity: 0, y: 0 }}
+              whileInView={{ opacity: 1, y: 0  }}
+              viewport={{ once: true, margin: "50px" }}
+              whileHover={{ y: -7, boxShadow: "0 10px 30px  var(--accent-color)" }}
               transition={{ duration: 0.3 }}
             >
               <h3 className="category-title">{category.title}</h3>
@@ -51,7 +51,7 @@ const Skills = () => {
                   <motion.span
                     key={skillIndex}
                     className="skill-tag"
-                    whileHover={{ scale: 1.1 }}
+                    whileHover={{ scale: 2.1 }}
                     transition={{ type: "spring", stiffness: 400 }}
                   >
                     {skill}

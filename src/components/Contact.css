@@ -48,7 +48,8 @@
   margin-bottom: 0.25rem;
 }
 
-.info-item a, .info-item p {
+.info-item a,
+.info-item p {
   color: var(--text-secondary);
   transition: color var(--transition-fast);
 }
