@@ -1,7 +1,7 @@
 .about-content {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 4rem;
+  grid-template-columns: 2fr;
+  gap: 1rem;
   align-items: center;
 }
 
@@ -24,7 +24,7 @@
 .about-cards {
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
+  gap: 1rem;
 }
 
 .about-card {
@@ -37,13 +37,12 @@
 
 .about-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-  border-color: rgba(59, 130, 246, 0.3);
+  box-shadow: 0 10px 30px  rgb(220, 13, 13);
+  border-color:  var(--accent-color);
 }
 
 .about-card-icon {
   color: var(--accent-color);
-  margin-bottom: 0.5rem;
 }
 
 .about-card h3 {
